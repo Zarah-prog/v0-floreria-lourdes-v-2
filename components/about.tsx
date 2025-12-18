@@ -6,7 +6,7 @@ export function About() {
           {/* Image */}
           <div className="relative h-96">
             <img
-              src="/florist-arranging-flowers-in-shop.jpg"
+              src="/floreria-lourdes-owner.jpeg"
               alt="Floristería Lourdes"
               className="w-full h-full object-cover rounded-2xl shadow-lg"
             />
